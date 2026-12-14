@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "haki:rope_binding",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/haki_rope" },
+      "geometry": { "default": "geometry.haki.rope_binding" },
+      "animations": {
+        "idle": "animation.haki.rope_idle",
+        "snap": "animation.haki.rope_snap"
+      },
+      "scripts": { "animate": ["idle"] },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}
